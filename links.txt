@@ -875,3 +875,4 @@ https://github.com/muesli/termenv
 https://github.com/tidwall/btree
 https://github.com/blinkbean/dingtalk
 https://github.com/jeremywohl/flatten
+https://github.com/globocom/go-m3u8
