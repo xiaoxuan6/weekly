@@ -882,3 +882,4 @@ https://github.com/bcicen/jstream
 https://github.com/creasty/defaults
 https://github.com/denisbrodbeck/machineid
 https://github.com/vbauerster/mpb
+https://github.com/acarl005/stripansi
