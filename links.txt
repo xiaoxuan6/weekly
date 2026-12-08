@@ -881,3 +881,4 @@ https://jsoncrack.com/
 https://github.com/bcicen/jstream
 https://github.com/creasty/defaults
 https://github.com/denisbrodbeck/machineid
+https://github.com/vbauerster/mpb
