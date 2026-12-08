@@ -878,3 +878,4 @@ https://github.com/jeremywohl/flatten
 https://github.com/globocom/go-m3u8
 https://github.com/AykutSarac/jsoncrack.com
 https://jsoncrack.com/
+https://github.com/bcicen/jstream
