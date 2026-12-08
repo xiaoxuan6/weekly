@@ -880,3 +880,4 @@ https://github.com/AykutSarac/jsoncrack.com
 https://jsoncrack.com/
 https://github.com/bcicen/jstream
 https://github.com/creasty/defaults
+https://github.com/denisbrodbeck/machineid
