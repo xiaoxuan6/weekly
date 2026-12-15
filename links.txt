@@ -888,3 +888,4 @@ https://github.com/vrischmann/userdir
 https://github.com/kbinani/screenshot
 https://github.com/mdp/qrterminal
 https://github.com/atotto/clipboard
+https://github.com/skip2/go-qrcode
