@@ -893,3 +893,4 @@ https://github.com/gen2brain/beeep
 https://github.com/golang-design/hotkey
 https://github.com/agclqq/goencryption
 https://github.com/robotn/gohook
+github.com/JohannesKaufmann/html-to-markdown
