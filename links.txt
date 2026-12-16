@@ -892,3 +892,4 @@ https://github.com/skip2/go-qrcode
 https://github.com/gen2brain/beeep
 https://github.com/golang-design/hotkey
 https://github.com/agclqq/goencryption
+https://github.com/robotn/gohook
