@@ -895,3 +895,4 @@ https://github.com/agclqq/goencryption
 https://github.com/robotn/gohook
 github.com/JohannesKaufmann/html-to-markdown
 https://github.com/cavaliergopher/grab
+https://github.com/golang/freetype
