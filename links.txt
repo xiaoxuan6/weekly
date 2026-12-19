@@ -897,3 +897,4 @@ github.com/JohannesKaufmann/html-to-markdown
 https://github.com/cavaliergopher/grab
 https://github.com/golang/freetype
 https://github.com/mssola/useragent
+https://github.com/unrolled/secure
