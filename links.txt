@@ -906,3 +906,4 @@ github.com/getlantern/systray
 https://github.com/getlantern/systray
 https://github.com/cheggaaa/pb
 https://github.com/atomicgo/keyboard
+https://github.com/dablelv/cyan
