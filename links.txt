@@ -908,3 +908,4 @@ https://github.com/cheggaaa/pb
 https://github.com/atomicgo/keyboard
 https://github.com/dablelv/cyan
 https://github.com/patrickmn/go-cache
+https://github.com/linexjlin/systray-icons
