@@ -910,3 +910,4 @@ https://github.com/dablelv/cyan
 https://github.com/patrickmn/go-cache
 https://github.com/linexjlin/systray-icons
 https://github.com/cdujeu/crossicon
+https://github.com/AlecAivazis/survey
