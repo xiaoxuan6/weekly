@@ -924,3 +924,4 @@ https://github.com/ncruces/zenity
 https://github.com/vrischmann/userdir
 https://github.com/go-toast/toast
 https://github.com/Baozisoftware/qrcode-terminal-go
+https://github.com/caarlos0/env
