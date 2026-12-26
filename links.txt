@@ -920,3 +920,4 @@ https://github.com/eiannone/keyboard
 https://github.com/daspoet/gowinkey
 https://github.com/vova616/screenshot
 https://github.com/skanehira/clipboard-image
+https://github.com/ncruces/zenity
