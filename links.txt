@@ -923,3 +923,4 @@ https://github.com/skanehira/clipboard-image
 https://github.com/ncruces/zenity
 https://github.com/vrischmann/userdir
 https://github.com/go-toast/toast
+https://github.com/Baozisoftware/qrcode-terminal-go
