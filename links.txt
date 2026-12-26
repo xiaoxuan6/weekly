@@ -922,3 +922,4 @@ https://github.com/vova616/screenshot
 https://github.com/skanehira/clipboard-image
 https://github.com/ncruces/zenity
 https://github.com/vrischmann/userdir
+https://github.com/go-toast/toast
