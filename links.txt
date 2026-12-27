@@ -933,3 +933,4 @@ https://github.com/gen2brain/dlgs
 https://github.com/tcnksm/go-latest
 https://github.com/facette/natsort
 https://github.com/martinlindhe/notify
+https://github.com/martinlindhe/inputbox
