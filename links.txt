@@ -935,3 +935,4 @@ https://github.com/facette/natsort
 https://github.com/martinlindhe/notify
 https://github.com/martinlindhe/inputbox
 https://github.com/akavel/rsrc
+https://github.com/reujab/wallpaper
