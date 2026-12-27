@@ -937,3 +937,4 @@ https://github.com/martinlindhe/inputbox
 https://github.com/akavel/rsrc
 https://github.com/reujab/wallpaper
 https://github.com/gofrs/flock
+https://github.com/fumiama/imgsz
