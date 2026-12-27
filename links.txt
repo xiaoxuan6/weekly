@@ -927,3 +927,4 @@ https://github.com/Baozisoftware/qrcode-terminal-go
 https://github.com/caarlos0/env
 https://github.com/nightlyone/lockfile
 https://github.com/0xAX/notificator
+https://github.com/gogpu/systray
