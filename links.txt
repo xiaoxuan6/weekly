@@ -938,3 +938,4 @@ https://github.com/akavel/rsrc
 https://github.com/reujab/wallpaper
 https://github.com/gofrs/flock
 https://github.com/fumiama/imgsz
+https://github.com/golang-design/clipboard
