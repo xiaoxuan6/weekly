@@ -941,3 +941,4 @@ https://github.com/fumiama/imgsz
 https://github.com/golang-design/clipboard
 https://github.com/gorilla/websocket
 https://github.com/skratchdot/open-golang
+https://github.com/robert-nix/ansihtml
