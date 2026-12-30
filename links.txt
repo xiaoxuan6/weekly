@@ -946,3 +946,4 @@ https://github.com/common-nighthawk/go-figure
 https://github.com/mattn/drawcmd
 https://github.com/brianvoe/gofakeit
 https://github.com/o1egl/govatar
+https://github.com/Lofanmi/chinese-calendar-golang
