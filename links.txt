@@ -943,3 +943,4 @@ https://github.com/gorilla/websocket
 https://github.com/skratchdot/open-golang
 https://github.com/robert-nix/ansihtml
 https://github.com/common-nighthawk/go-figure
+https://github.com/mattn/drawcmd
