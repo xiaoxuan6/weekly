@@ -948,3 +948,4 @@ https://github.com/brianvoe/gofakeit
 https://github.com/o1egl/govatar
 https://github.com/Lofanmi/chinese-calendar-golang
 https://github.com/eatmoreapple/openwechat
+https://github.com/cli/safeexec
